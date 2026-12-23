@@ -1,0 +1,6 @@
+langchain_ollama
+asyncio>=4.0.0
+dotenv>=0.9.9
+fastmcp>=4.1.4
+langchain[mcp]>=1.4.7
+uuid>=1.30
